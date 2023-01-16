@@ -619,3 +619,117 @@ Yurok and Wiyot. I had these in with central Algonquian before but.... it doesn'
 * Metis
 * Anglo-Metis (I'm not sure whether to keep them here or to put them in British. Might have to do more research. For now, they'll be here.)
 * Bungi
+
+## AFRICA
+
+***
+
+## Mande
+* Mali
+* Songhai
+* Soninke
+* Bambara
+* Bozo
+* Dyola
+## Sahelian
+* Hausa
+* Kanuri
+* Bilala
+* Tunjur
+* Senegambian
+* Fulani
+## West African
+* Yorumba
+* Aka
+* Nupe
+* Fon
+* Mossi
+* Dagomba
+## Southern African
+* Makua
+* Nguni
+* Bemba
+* Shona
+* Nyasa
+* Tawana
+* Tsonga
+## Kongo
+* Lunda
+* Luba
+* Kongolese
+* Yaka
+* Kuba
+* Mbundu
+* Chokwe
+* Mbangala
+* Jukun
+* Sawabuntu
+* Tegali
+* Ovambo
+* Kavango
+## Great Lakes
+* Rwandan
+* Ganda
+* Masaba
+## Eastern Bantu
+* Takama
+* Bena
+* Bantu
+* Swahili
+## Cushitic
+* Somali
+* Harari
+* Afar
+* Oromo
+* Tigray
+* Sidamo
+* Amhara
+## Sudanese
+* Acholi
+* Nubian
+* Beja
+* Luo
+* Berta
+## Berber
+Basically just Arabs in Africa but culturally distinct enough to not be classified along with Arab group
+* Tuareg
+* Berber
+* Shilha
+* Riffian
+* Guanche
+* Kabylian
+* Libyan Berbers
+## Saharan
+* Fur
+## Khoisan
+Disproven group, but ah well. It is a grand mess, and this is better than putting them in a Bantoid group. Basing this culture group on percieved senses of 'other', rather than linguistics or genetics, as that is too unclear to proper do at the moment
+* Khoisan
+* San
+* Kama
+* Tshu Khwe
+* Kwadi
+* Juu
+
+## OCEANIA
+
+***
+
+## Papuan
+* Papuan
+## Aboriginal Australian
+* Aboriginal
+* Yura
+* Paman
+* Gunwinyguan
+* Palawa
+* Kulin
+* Gamilaraay
+* Nyoongah
+## Pacific
+* Maori
+* Melanesian
+* Moluccan
+* Polynesian
+* Hawaiian
+* Timorese
+* Biamenese
