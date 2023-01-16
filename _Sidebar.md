@@ -15,4 +15,4 @@
 * **[East Slavic](https://github.com/Volkorel/Jamahiriya-GrandCampaign/wiki/CULTURES#east-slavic)**
 * **[Baltic](https://github.com/Volkorel/Jamahiriya-GrandCampaign/wiki/CULTURES#baltic)**
 * **[Hellenic](https://github.com/Volkorel/Jamahiriya-GrandCampaign/wiki/CULTURES#byzantine-hellenic)**
-**[ASIA](https://github.com/Volkorel/Jamahiriya-GrandCampaign/wiki/CULTURES#asia) 
+**[ASIA](https://github.com/Volkorel/Jamahiriya-GrandCampaign/wiki/CULTURES#asia)**
