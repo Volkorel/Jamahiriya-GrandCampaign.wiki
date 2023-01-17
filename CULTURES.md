@@ -43,6 +43,9 @@ Here's a list of all cultures. I'm doing this to compile them better instead of 
 ## Scandinavian
 * Gotlander
 * Faroese
+* Marisbaltician
+* Vinlandi
+* Serklandi
 * Norse
 * Holmgardi
 * Svensk
